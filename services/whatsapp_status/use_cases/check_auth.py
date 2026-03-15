@@ -8,7 +8,6 @@ selector fallbacks for resilience (WhatsApp Web / WhatsApp Business).
 
 import logging
 import time
-from typing import Optional
 
 from services.whatsapp_status.adapters.selectors import WhatsAppSelectors
 from services.whatsapp_status.config import config
