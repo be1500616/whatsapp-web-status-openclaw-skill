@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# OS/editor noise
+.DS_Store
+
+# Runtime artifacts
+logs/
+*.log
+
+# Service-specific local data
+services/whatsapp_status/debug_snapshot.txt
+services/whatsapp_status/debug_dom_output.txt
