@@ -20,6 +20,4 @@ Archived here:
 - `debug_dom.py`
 - `debug_page.py`
 - `debug_status_screenshot.py`
-- `debug_dom_output.txt`
-- `debug_snapshot.txt`
 - `DESIGN_LABELS_CDP.md`
